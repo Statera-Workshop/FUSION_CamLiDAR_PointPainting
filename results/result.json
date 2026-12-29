@@ -1,0 +1,17 @@
+{
+ "name": "fus4_pointpainting",
+ "group": "P4_FUSION3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the wrong-frame reference",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.7907,
+ "chance": 0.0003,
+ "first10_loss": 2.38913,
+ "last10_loss": 0.88578,
+ "gpu_h": 0.11,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 08:17",
+ "notes": "PointPainting (Vora et al. 2020): class scores of an image segmentation head are appended to the LiDAR points. Workshop: the head learns from projected points inside the 3D boxes; class AP [0.931, 0.752, 0.689]; with the image of another frame 0.0662; 10000 steps, batch 8; LiDAR only, same steps 0.8331 [0.935, 0.801, 0.763] (information, not part of the verdict); peak VRAM 2.3 GiB; seed 777"
+}
